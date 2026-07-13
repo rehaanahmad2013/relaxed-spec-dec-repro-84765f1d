@@ -1,5 +1,16 @@
 # A Practical Investigation of Training-free Relaxed Speculative Decoding
 
+[![Open in molab](https://marimo.io/molab-shield.svg)](https://molab.marimo.io/github/rehaanahmad2013/relaxed-spec-dec-repro-84765f1d/blob/main/claim_tutorial.py)
+
+## Interactive reproduction tutorial
+
+The self-contained [marimo tutorial](claim_tutorial.py) partially reproduces
+the paper's Key Finding 2 / Table 3 mechanism: longer draft lengths expose more
+acceptance headroom for relaxed speculative decoding. It embeds all formal
+results, includes a response-cost explorer, and offers an optional bounded GPU
+teaching lab. Formal runs and exact provenance live on immutable experiment
+branches linked inside the notebook.
+
 <p align="center">
   <img src="assets/relaxed_spec_dec_tradeoff.png" alt="Relaxed speculative decoding trade-off" width="80%">
 </p>
