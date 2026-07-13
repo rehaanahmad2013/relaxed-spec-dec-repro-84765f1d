@@ -2,7 +2,7 @@
   "drafter_model": "Qwen/Qwen2.5-0.5B-Instruct",
   "verifier_model": "Qwen/Qwen2.5-1.5B-Instruct",
   "draft_lengths": [3, 5, 10, 20],
-  "cactus_deltas": [0.0],
+  "cactus_deltas": [0.0, 0.1, 0.25, 1.0],
   "monte_carlo_repeats": 512,
   "seed": 260708690
 }
