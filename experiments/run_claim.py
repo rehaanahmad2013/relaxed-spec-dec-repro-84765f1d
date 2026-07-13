@@ -16,6 +16,15 @@ import time
 from pathlib import Path
 
 
+CONFIG_PATH = Path("experiments/claim_config.json")
+CONFIG_PROBE = json.loads(CONFIG_PATH.read_text())
+if CONFIG_PROBE.get("mode") == "toy_gpu_lab":
+    import runpy
+
+    runpy.run_path("experiments/toy_gpu_lab.py", run_name="__main__")
+    raise SystemExit(0)
+
+
 def ensure_runtime() -> None:
     missing = [
         name
@@ -104,7 +113,7 @@ def accepted_prefix_means(
 
 def main() -> None:
     started = time.perf_counter()
-    config = json.loads(Path("experiments/claim_config.json").read_text())
+    config = json.loads(CONFIG_PATH.read_text())
     if not torch.cuda.is_available():
         raise RuntimeError("This formal experiment requires a CUDA GPU.")
 
